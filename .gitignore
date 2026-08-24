@@ -1,0 +1,9 @@
+# результаты экспериментов (генерируются скриптами bench/)
+experiment/
+
+# служебные файлы экспериментов
+.stop-readers
+nohup.out
+
+# macOS
+.DS_Store
